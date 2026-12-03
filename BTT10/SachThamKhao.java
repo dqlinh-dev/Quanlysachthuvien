@@ -28,8 +28,8 @@ public class SachThamKhao extends Sach {
     }
 
     @Override
-    public void tinhThanhTien() {
-        thanhTien = soLuong * donGia + thue;
+    public double tinhThanhTien() {
+        return soLuong * donGia + thue;
     }
 
     @Override
@@ -38,11 +38,10 @@ public class SachThamKhao extends Sach {
         System.out.print("Nhap thue: ");
         setThue(sc.nextDouble());
         sc.nextLine();
-        tinhThanhTien();
     }
 
     @Override
     public String toString() {
-        return "SachThamKhao[" + super.toString() + ", thue=" + thue + ", thanhTien=" + thanhTien + "]";
+        return "SachThamKhao[" + super.toString() + ", thue=" + thue + ", thanhTien=" + tinhThanhTien() + "]";
     }
 }

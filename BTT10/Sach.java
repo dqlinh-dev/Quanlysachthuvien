@@ -8,7 +8,6 @@ public abstract class Sach implements IThanhtien {
     protected double donGia;
     protected int soLuong;
     protected String nhaXuatBan;
-    protected double thanhTien;
 
     public Sach() {
     }
@@ -67,10 +66,6 @@ public abstract class Sach implements IThanhtien {
 
     public void setNhaXuatBan(String nhaXuatBan) {
         this.nhaXuatBan = nhaXuatBan;
-    }
-
-    public double getThanhTien() {
-        return thanhTien;
     }
 
     public void Nhap(Scanner sc) {

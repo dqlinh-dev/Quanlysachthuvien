@@ -25,12 +25,11 @@ public class SachGiaoKhoa extends Sach {
     }
 
     @Override
-    public void tinhThanhTien() {
-        if (tinhTrang != null && tinhTrang.equalsIgnoreCase("moi")) {
-            thanhTien = soLuong * donGia;
-        } else {
-            thanhTien = soLuong * donGia * 0.5;
-        }
+    public double tinhThanhTien() {
+        if (tinhTrang != null && tinhTrang.equalsIgnoreCase("moi"))
+            return soLuong * donGia;
+        else
+            return soLuong * donGia * 0.5;
     }
 
     @Override
@@ -38,11 +37,10 @@ public class SachGiaoKhoa extends Sach {
         super.Nhap(sc);
         System.out.print("Nhap tinh trang (moi/cu): ");
         setTinhTrang(sc.nextLine());
-        tinhThanhTien();
     }
 
     @Override
     public String toString() {
-        return "SachGiaoKhoa[" + super.toString() + ", tinhTrang=" + tinhTrang + ", thanhTien=" + thanhTien + "]";
+        return "SachGiaoKhoa[" + super.toString() + ", tinhTrang=" + tinhTrang + ", thanhTien=" + tinhThanhTien() + "]";
     }
 }

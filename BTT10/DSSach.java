@@ -89,10 +89,10 @@ public class DSSach {
         for (int i = 0; i < n; i++) {
             if (ds[i] instanceof SachGiaoKhoa) {
                 demSGK++;
-                tongTienSGK += ds[i].getThanhTien();
+                tongTienSGK += ds[i].tinhThanhTien();
             } else {
                 demSTK++;
-                tongTienSTK += ds[i].getThanhTien();
+                tongTienSTK += ds[i].tinhThanhTien();
             }
         }
 
